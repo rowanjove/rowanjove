@@ -8,12 +8,11 @@
 
 # jove-R
 
-**Local-first software for personal computing.**  
-为个人计算环境构建本地优先的软件。
+**Local-first software for personal computing.**
 
 Windows · Rust · Tauri · Personal Data · AI-assisted Workflows
 
-[Website · 个人网站](https://rowanjove.top) &nbsp;·&nbsp; [Repositories · 全部项目](https://github.com/rowanjove?tab=repositories)
+[Website](https://rowanjove.top) &nbsp;·&nbsp; [Repositories](https://github.com/rowanjove?tab=repositories)
 
 </div>
 
