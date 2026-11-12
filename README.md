@@ -13,13 +13,30 @@
 
 Windows · Rust · Tauri · Personal Data · AI-assisted Workflows
 
-[rowanjove.top](https://rowanjove.top) &nbsp;·&nbsp; [X (Twitter)](https://x.com/rowanjove)
+[Website · 个人网站](https://rowanjove.top) &nbsp;·&nbsp; [Repositories · 全部项目](https://github.com/rowanjove?tab=repositories)
 
 </div>
 
 ---
 
-## Selected Work
+## Recent Projects · 近期项目
+
+围绕本地数据、AI 工作流与家庭网络的新工具。功能与安装方式以各项目文档为准。
+
+| Project | 用途 | Platform / Stack |
+|---|---|---|
+| **[XlikeMind](https://github.com/rowanjove/XlikeMind)** | 将 X 点赞与收藏整理为可搜索、可导出、可离线阅读的本地文库；AI 整理可选 | Chrome Extension · TypeScript · IndexedDB |
+| **[HomeNode](https://github.com/rowanjove/HomeNode)** | 轻量家庭网络面板，集中查看局域网设备、节点状态、网卡流量与活动记录 | Linux · Python · JavaScript |
+| **[OCR-AI-Translator](https://github.com/rowanjove/OCR-AI-Translator)** | 原生 Windows 翻译与文本改写工具，支持粘贴输入、Snipaste OCR 适配与自定义 AI API | Windows · C++20 · Win32 |
+| **[ModelDeck](https://github.com/rowanjove/ModelDeck)** | 本地优先的多模态 AI 工作台，连接云端 API 或本地推理服务，管理对话、创作任务与 Agent 会话 | Windows · Rust · Tauri · React |
+| **[AI-Music-Processor](https://github.com/rowanjove/AI-Music-Processor)** | 本地音频精修、人声换声、分轨与辅助扒谱工作台 | Windows · Python · Audio |
+| **[CueVault](https://github.com/rowanjove/CueVault)** | 本地提示词管理、标签筛选与 JSON 备份，支持桌面端和独立 HTML 版 | Windows / Browser · Tauri · SQLite |
+| **[Rendora](https://github.com/rowanjove/Rendora)** | 面向 HTML/CSS 源码的可视化前端编辑器，支持画布与代码双向同步、响应式检查 | Tauri · React · TypeScript |
+| **[Changkong Daily Newsroom](https://github.com/rowanjove/changkong-daily-newsroom)** | 多 Agent 新闻采编规范，涵盖信源核验、事实锁、编辑与发布门禁 | Python · Agent Workflow |
+
+---
+
+## Selected Work · 精选作品
 
 ### [INKREST](https://github.com/rowanjove/INKREST)
 
@@ -61,7 +78,7 @@ Desktop research crawler and web archival platform. Leverages `curl_cffi` for li
 
 ---
 
-## Small Tools
+## Small Tools · 日常工具
 
 Focused utilities designed for specific friction points in daily personal computing.
 
@@ -79,7 +96,7 @@ Focused utilities designed for specific friction points in daily personal comput
 
 ---
 
-## Principles
+## Principles · 设计原则
 
 - **Local-first**: Personal data stays under the user's control.
 - **Purpose-built**: Small tools should solve concrete problems clearly.
@@ -107,4 +124,3 @@ Exploratory prototypes and early concept verifications:
 ## Elsewhere
 
 - **Website**: [rowanjove.top](https://rowanjove.top)
-- **X (Twitter)**: [@rowanjove](https://x.com/rowanjove)
