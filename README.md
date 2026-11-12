@@ -21,18 +21,16 @@ Windows · Rust · Tauri · Personal Data · AI-assisted Workflows
 
 ## Recent Projects · 近期项目
 
-围绕本地数据、AI 工作流与家庭网络的新工具。功能与安装方式以各项目文档为准。
-
-| Project | 用途 | Platform / Stack |
+| Project | Purpose | Platform / Stack |
 |---|---|---|
-| **[XlikeMind](https://github.com/rowanjove/XlikeMind)** | 将 X 点赞与收藏整理为可搜索、可导出、可离线阅读的本地文库；AI 整理可选 | Chrome Extension · TypeScript · IndexedDB |
-| **[HomeNode](https://github.com/rowanjove/HomeNode)** | 轻量家庭网络面板，集中查看局域网设备、节点状态、网卡流量与活动记录 | Linux · Python · JavaScript |
-| **[OCR-AI-Translator](https://github.com/rowanjove/OCR-AI-Translator)** | 原生 Windows 翻译与文本改写工具，支持粘贴输入、Snipaste OCR 适配与自定义 AI API | Windows · C++20 · Win32 |
-| **[ModelDeck](https://github.com/rowanjove/ModelDeck)** | 本地优先的多模态 AI 工作台，连接云端 API 或本地推理服务，管理对话、创作任务与 Agent 会话 | Windows · Rust · Tauri · React |
-| **[AI-Music-Processor](https://github.com/rowanjove/AI-Music-Processor)** | 本地音频精修、人声换声、分轨与辅助扒谱工作台 | Windows · Python · Audio |
-| **[CueVault](https://github.com/rowanjove/CueVault)** | 本地提示词管理、标签筛选与 JSON 备份，支持桌面端和独立 HTML 版 | Windows / Browser · Tauri · SQLite |
-| **[Rendora](https://github.com/rowanjove/Rendora)** | 面向 HTML/CSS 源码的可视化前端编辑器，支持画布与代码双向同步、响应式检查 | Tauri · React · TypeScript |
-| **[Changkong Daily Newsroom](https://github.com/rowanjove/changkong-daily-newsroom)** | 多 Agent 新闻采编规范，涵盖信源核验、事实锁、编辑与发布门禁 | Python · Agent Workflow |
+| **[XlikeMind](https://github.com/rowanjove/XlikeMind)** | Searchable offline library for X likes and bookmarks, with export and optional AI-assisted organization | Chrome Extension · TypeScript · IndexedDB |
+| **[HomeNode](https://github.com/rowanjove/HomeNode)** | Lightweight home network dashboard for LAN devices, system health, network traffic, and activity logs | Linux · Python · JavaScript |
+| **[OCR-AI-Translator](https://github.com/rowanjove/OCR-AI-Translator)** | Native Windows translation and rewriting tool with clipboard input, Snipaste OCR integration, and support for custom AI APIs | Windows · C++20 · Win32 |
+| **[ModelDeck](https://github.com/rowanjove/ModelDeck)** | Local-first multimodal AI workbench for chat, creative tasks, and agent sessions, powered by cloud APIs or local inference servers | Windows · Rust · Tauri · React |
+| **[AI-Music-Processor](https://github.com/rowanjove/AI-Music-Processor)** | Local audio workbench for audio enhancement, voice conversion, stem separation, and assisted music transcription | Windows · Python · Audio |
+| **[CueVault](https://github.com/rowanjove/CueVault)** | Local prompt library with tag filtering and JSON backups, available as a desktop app or a standalone HTML file | Windows / Browser · Tauri · SQLite |
+| **[Rendora](https://github.com/rowanjove/Rendora)** | Source-first visual editor for HTML/CSS, with two-way canvas and code synchronization and responsive layout checks | Tauri · React · TypeScript |
+| **[Changkong Daily Newsroom](https://github.com/rowanjove/changkong-daily-newsroom)** | Multi-agent newsroom workflow specification covering source verification, fact preservation, editing, and pre-publication checks | Python · Agent Workflow |
 
 ---
 
