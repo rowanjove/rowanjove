@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Rowan — Local-first software, desktop tools, and personal digital archives" src="assets/banner-dark.svg" width="100%">
+  <img alt="Rowan — Offline-ready software, desktop tools, and personal digital archives" src="assets/banner-dark.svg" width="100%">
 </picture>
 
 # Rowan
 
-I build local-first software and small utilities—mostly for my own desk, and mostly for Windows and the browser. Having watched web services shut down, bookmarks rot, and everyday tools turn into cloud subscriptions, I prefer software that keeps personal data in plain files or local SQLite databases, stays quiet in the background, and still works years later without a server to babysit.
+I build standalone desktop software and small utilities—mostly for my own desk, and mostly for Windows and the browser. Having watched web services shut down, bookmarks rot, and everyday tools turn into cloud subscriptions, I prefer software that keeps personal data in plain files or local SQLite databases, stays quiet in the background, and still works years later without a server to babysit.
 
 Most of my work is written in **Rust** (Tauri), **Python**, **TypeScript**, **Go**, and **C++20**. Alongside code, I keep essays, poetry, and archived writing at **[rowanjove.top](https://rowanjove.top)**.
 
@@ -26,7 +26,7 @@ Process-level network routing and diagnostics for Windows. Transparently directs
 
 ### [Browsory · 浏览足迹](https://github.com/rowanjove/Browsory)
 
-Local-first browser history archive and analytics across Chromium profiles (Chrome, Edge, Brave, Vivaldi), Firefox databases, and Google Takeout exports. Copies active browser databases via read-only snapshots to sync cleanly without SQLite file locks, indexes tens of thousands of visits with SQLite FTS5 for sub-millisecond full-text search, and provides temporal activity heatmaps, PIN lock protection, and optional local LLM recall.
+Offline browser history archive and analytics across Chromium profiles (Chrome, Edge, Brave, Vivaldi), Firefox databases, and Google Takeout exports. Copies active browser databases via read-only snapshots to sync cleanly without SQLite file locks, indexes tens of thousands of visits with SQLite FTS5 for sub-millisecond full-text search, and provides temporal activity heatmaps, PIN lock protection, and optional local LLM recall.
 
 [![Browsory](assets/hero-browsory.png)](https://github.com/rowanjove/Browsory)
 
@@ -36,7 +36,7 @@ Local-first browser history archive and analytics across Chromium profiles (Chro
 
 ### [INKREST · 栖墨](https://github.com/rowanjove/INKREST)
 
-Local-first workspace for long-form fiction writing. Connects story blueprint planning, rich-text manuscript editing, chapter state extraction, vector memory retrieval, and multi-agent drafting with pre-commit quality gates that check narrative continuity, character consistency, and prohibited phrasing before chapters land on disk. Exports clean Markdown, DOCX, EPUB 3, and print-ready PDF.
+Standalone desktop workspace for long-form fiction writing. Connects story blueprint planning, rich-text manuscript editing, chapter state extraction, vector memory retrieval, and multi-agent drafting with pre-commit quality gates that check narrative continuity, character consistency, and prohibited phrasing before chapters land on disk. Exports clean Markdown, DOCX, EPUB 3, and print-ready PDF.
 
 [![INKREST](assets/hero-inkrest.png)](https://github.com/rowanjove/INKREST)
 
@@ -67,7 +67,7 @@ Tools for keeping personal copies of web pages, social threads, and reading trac
 
 ### Desktop Workbenches & Creative Workflows
 
-Local-first environments for model orchestration, translation, audio processing, and source-level design.
+Self-contained desktop environments for model orchestration, translation, audio processing, and source-level design.
 
 | Project | Purpose | Stack & Distribution |
 |---|---|---|
