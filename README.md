@@ -1,88 +1,47 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Rowan. Ideas, systems, and software." src="assets/banner-light.svg" width="100%">
+  <img alt="Rowan — Software &amp; writing" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I'm Rowan. I build desktop applications, developer tools, and AI-assisted software, mostly for Windows and the browser. Many of them start as something I wanted on my own machine. I'm interested in software architecture, human–computer interaction, and the small design decisions that make a tool worth coming back to.
+I’m Rowan. I write software, mostly for Windows and the web. I also write [essays and the occasional poem](https://rowanjove.top/), mostly in Chinese.
 
-[Website](https://rowanjove.top) · [Repositories](https://github.com/rowanjove?tab=repositories)
+I’ve been piecing together an archive of my old posts. Some of the forums I wrote on are gone now. That probably explains why so many of my projects are about keeping a copy of something.
 
 ## Selected work
 
-### [ProxyDuck](https://github.com/rowanjove/ProxyDuck)
+**[Browsory](https://github.com/rowanjove/Browsory)** lets you search your browser history across Chrome, Edge and Firefox on Windows. A few words from the page title are enough.
 
-**Per-application proxy routing for Windows.** Chosen apps go through a local SOCKS5 proxy while the rest of the system stays direct. It comes with a background service, a rule simulator, a CLI, and a network doctor that snapshots settings before it repairs anything.
+**[MarkClip](https://github.com/rowanjove/MarkClip)** saves a whole article or just the paragraph you highlighted as Markdown. Equations, tables and code blocks come along too.
 
-<sub>Rust · Tauri · WinpkFilter · Windows service&emsp;·&emsp;[Releases](https://github.com/rowanjove/ProxyDuck/releases)</sub>
+**[INKREST](https://github.com/rowanjove/INKREST)** is a writing desk for long fiction. AI agents help draft and revise chapters, keeping track of characters and events as the story grows.
 
-### [INKREST](https://github.com/rowanjove/INKREST)
+**[HomeRadar](https://github.com/rowanjove/HomeRadar)** runs on Linux. If a video call freezes, you can check whether the network was dropping packets or your laptop had just switched access points.
 
-**A desktop workspace for writing long-form fiction with AI agents.** Planning, drafting, and revision run as a pipeline of specialized agents with shared story memory. Quality gates check continuity before a chapter is saved, and the author can pause or redirect a run at any point. Exports to DOCX, EPUB, and PDF.
-
-<sub>Python · FastAPI · Vue 3 · Electron · SQLite&emsp;·&emsp;[Releases](https://github.com/rowanjove/INKREST/releases)</sub>
-
-### [Browsory](https://github.com/rowanjove/Browsory)
-
-**One searchable archive for your browser history.** Browsory reads history from Chrome, Edge, Firefox, Arc, and other browsers and keeps it in a single archive on Windows, with full-text search, filters, visit trends, Google Takeout import, and an optional encrypted vault.
-
-<sub>Rust · Tauri 2 · React · SQLite FTS5&emsp;·&emsp;[Releases](https://github.com/rowanjove/Browsory/releases)</sub>
-
-### [ModelDeck](https://github.com/rowanjove/ModelDeck)
-
-**A Windows workbench for chat, image, video, and audio models.** It connects cloud APIs and local servers like Ollama, LM Studio, and ComfyUI in one app. Generation jobs run in a persistent Rust queue, so switching views doesn't interrupt them, and agents call MCP tools behind permission prompts.
-
-<sub>Rust · Tauri 2 · React 19 · SQLite&emsp;·&emsp;[Releases](https://github.com/rowanjove/ModelDeck/releases)</sub>
-
-## More projects
-
-| AI & agents | |
-|:--|:--|
-| [AgentAtlas](https://github.com/rowanjove/AgentAtlas) | Study workbench for AI agent engineering: linked notes, dependency graphs, and step-through simulations of agent mechanisms |
-| [Changkong Daily](https://github.com/rowanjove/changkong-daily-newsroom) | Specification and tooling for a multi-agent newsroom, with staged research and verification gates before anything is published |
-| [AI Music Processor](https://github.com/rowanjove/AI-Music-Processor) | Audio workbench for mastering, RVC voice conversion, stem separation, and MIDI transcription |
-| [OCR AI Translator](https://github.com/rowanjove/OCR-AI-Translator) | Small native Win32 app for translating and rewriting text with your own AI API, with OCR input through Snipaste |
-| [CueVault](https://github.com/rowanjove/CueVault) | Prompt library with templates, variants, and fill-in placeholders, as a desktop app or a single HTML file |
-
-| Web & reading | |
-|:--|:--|
-| [WebVault](https://github.com/rowanjove/WebVault) | Records browser sessions over Chromium CDP into WARC/WACZ archives, with offline replay and page diffs |
-| [Loomark](https://github.com/rowanjove/Loomark) | Web capture and site monitoring for research, with rule-based extraction, Playwright rendering, and full-text search |
-| [Rivu](https://github.com/rowanjove/Rivu) | RSS reader for Windows with Atom, JSON Feed, and RSSHub support, full-text search, and saved articles |
-| [XlikeMind](https://github.com/rowanjove/XlikeMind) | Chrome extension that turns your X likes and bookmarks into a searchable, exportable library |
-| [Postcase-X](https://github.com/rowanjove/Postcase-X) | Exports X posts, threads, and articles to Markdown · [Chrome Web Store](https://chromewebstore.google.com/detail/x-markdown-exporter/alicknocngkldhijfocddaepnfpgjlee) |
-| [MarkClip](https://github.com/rowanjove/MarkClip) | Clips articles, selections, or whole pages to Markdown, keeping math, code blocks, and tables intact |
-
-| Developer tools | |
-|:--|:--|
-| [Rendora](https://github.com/rowanjove/Rendora) | Visual editor for plain HTML/CSS projects. Canvas edits are written back to the stylesheet, and code edits update the canvas |
-| [Orthos](https://github.com/rowanjove/Orthos) | Checks and edits config files (JSON, YAML, TOML, XML, INI, .env, HCL, and more) with tree, form, and diff views |
-| [RunTelos](https://github.com/rowanjove/RunTelos) | Portable Windows launcher for scripts, commands, executables, WSL tasks, and URLs |
-| [CF Nexarch](https://github.com/rowanjove/CF-Nexarch) | Desktop console for Cloudflare zones, DNS records, and Workers, with confirmation before every deploy |
-
-| Files & networks | |
-|:--|:--|
-| [StackHome](https://github.com/rowanjove/StackHome) | Windows file workspace for indexing, rule-based organizing, duplicate detection, and backups. Batch changes are previewed first |
-| [TuXuArchive](https://github.com/rowanjove/TuXuArchive) | Batch classify, rename, and archive images on Windows, with a preview before anything moves |
-| [LANDrop](https://github.com/rowanjove/LANDrop) | Single-binary file and text sharing over the local network. Other devices only need a browser |
-| [Metaxy](https://github.com/rowanjove/Metaxy) | Relay for moving text and files between devices with short pickup codes, built on Cloudflare Workers, D1, and R2 |
-| [HomeNode](https://github.com/rowanjove/HomeNode) | Lightweight home network dashboard for Linux: devices, node status, traffic, and Wi-Fi |
+**[Stratcast Alpha](https://github.com/rowanjove/Stratcast-Alpha)** simulates CS2 tournaments. You can try different draws to see how a single matchup can change a team’s chances of making the playoffs.
 
 <details>
-<summary><b>Experiments &amp; side projects</b></summary>
-<br>
+<summary><b>More projects by subject</b></summary>
 
-Prototypes and small builds, kept public for reference.
+**Reading & archiving**<br>
+[Rivu](https://github.com/rowanjove/Rivu) · [WebVault](https://github.com/rowanjove/WebVault) · [Loomark](https://github.com/rowanjove/Loomark) · [Postcase-X](https://github.com/rowanjove/Postcase-X) · [XlikeMind](https://github.com/rowanjove/XlikeMind)
 
-- **[Worldara](https://github.com/rowanjove/Worldara)**: worldbuilding workspace for long-form fiction, with entities, timelines, maps, and canon checks
-- **[WOL](https://github.com/rowanjove/WOL)**: a small browser game in Chinese where spinning wheels decide a simulated life · [Play](https://rowanjove.github.io/WOL/)
-- **[Pixkin](https://github.com/rowanjove/Pixkin)**: desktop companion for Windows with state-machine animations and local tool calls
-- **[PanNexus](https://github.com/rowanjove/PanNexus)**: federated search prototype on Nuxt 3, Cloudflare Pages, and D1
-- **[MediaFlow](https://github.com/rowanjove/MediaFlow)**: media link resolver running on Cloudflare Workers
-- **[Personal-Site-Matrix](https://github.com/rowanjove/Personal-Site-Matrix)**: 21 static personal site templates in plain HTML, CSS, and JavaScript
+**Desktop utilities**<br>
+[RunTelos](https://github.com/rowanjove/RunTelos) · [StackHome](https://github.com/rowanjove/StackHome) · [TuXuArchive](https://github.com/rowanjove/TuXuArchive) · [OCR AI Translator](https://github.com/rowanjove/OCR-AI-Translator)
+
+**Networks & file sharing**<br>
+[ProxyDuck](https://github.com/rowanjove/ProxyDuck) · [LANDrop](https://github.com/rowanjove/LANDrop) · [Metaxy](https://github.com/rowanjove/Metaxy) · [CF-Nexarch](https://github.com/rowanjove/CF-Nexarch)
+
+**Development**<br>
+[Rendora](https://github.com/rowanjove/Rendora) · [Orthos](https://github.com/rowanjove/Orthos) · [AgentAtlas](https://github.com/rowanjove/AgentAtlas) · [Personal Site Matrix](https://github.com/rowanjove/Personal-Site-Matrix)
+
+**AI & media**<br>
+[ModelDeck](https://github.com/rowanjove/ModelDeck) · [CueVault](https://github.com/rowanjove/CueVault) · [AI Music Processor](https://github.com/rowanjove/AI-Music-Processor) · [Changkong Daily](https://github.com/rowanjove/changkong-daily-newsroom) · [Douyin Live Helper](https://github.com/rowanjove/Douyin-Live-Helper)
+
+**Experiments**<br>
+[Worldara](https://github.com/rowanjove/Worldara) · [Pixkin](https://github.com/rowanjove/Pixkin) · [PanNexus](https://github.com/rowanjove/PanNexus) · [MediaFlow](https://github.com/rowanjove/MediaFlow) · [WOL](https://github.com/rowanjove/WOL)
 
 </details>
 
-## Beyond code
+---
 
-Away from the editor I write essays and the occasional poem, and I've been collecting old posts of mine from forums and platforms that have since shut down. It all lives at [rowanjove.top](https://rowanjove.top), mostly in Chinese.
+[Writing ↗](https://rowanjove.top/) &nbsp; · &nbsp; [All repositories ↗](https://github.com/rowanjove?tab=repositories)
