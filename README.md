@@ -9,15 +9,27 @@ I’ve been piecing together an archive of my old posts. Some of the forums I wr
 
 ## Selected work
 
-### [Postcase](https://github.com/rowanjove/Postcase-X) · Saving threads from X
+### [Browsory](https://github.com/rowanjove/Browsory) · Offline browser history archive
 
-<a href="assets/Postcase-X.png"><img align="right" width="40%" src="assets/Postcase-X.png" alt="Light, dark and floating export panels in Postcase"></a>
+<a href="assets/Browsory.png"><img align="right" width="40%" src="assets/Browsory.png" alt="Browsory home dashboard showing recent visits, sessions, and search"></a>
 
-Open a thread on X and scroll to load the posts you want to keep. Postcase gathers the author’s posts into one Markdown file, complete with quotes, images and links back to the originals.
+Collects history from Chrome, Edge, Brave, Vivaldi, Opera, Arc, Firefox and Zen into one SQLCipher-encrypted archive on your machine. Snapshots active browser databases read-only without closing your browsers, indexes visits with FTS5 and trigram search, and supports versioned offline page snapshots.
 
-Copy the text straight into your notes, or save a ZIP with the images alongside the text. The extension also handles long-form articles on X.
+Protected by Windows DPAPI or an independent passphrase, with atomic deletion that prevents deleted pages from returning on future imports, plus opt-in AI recall with outbound field preview.
 
-[Download](https://github.com/rowanjove/Postcase-X/releases/latest) · [English guide](https://github.com/rowanjove/Postcase-X/blob/HEAD/README.en.md) · [Chrome Web Store](https://chromewebstore.google.com/detail/x-markdown-exporter/alicknocngkldhijfocddaepnfpgjlee)
+[Download](https://github.com/rowanjove/Browsory/releases/latest) · [English guide](https://github.com/rowanjove/Browsory/blob/HEAD/README_EN.md)
+
+<br clear="all">
+
+### [ModelDeck](https://github.com/rowanjove/ModelDeck) · Lightweight multimodal AI workbench
+
+<a href="assets/ModelDeck.png"><img align="right" width="40%" src="assets/ModelDeck.png" alt="ModelDeck multimodal chat and workbench interface"></a>
+
+A Tauri v2 desktop workbench that connects cloud APIs and local inference servers (Ollama, LM Studio, ComfyUI, vLLM) without bundling heavy model weights or a Python runtime.
+
+Includes a persistent Rust background job queue with crash recovery, native ComfyUI workflow bridging, a singleton MCP process pool, DPAPI credential storage and FTS5 search.
+
+[Download](https://github.com/rowanjove/ModelDeck/releases/latest) · [Source](https://github.com/rowanjove/ModelDeck)
 
 <br clear="all">
 
@@ -33,27 +45,15 @@ The same page works in both directions. Drop a file into the queue on your compu
 
 <br clear="all">
 
-### [Orthos](https://github.com/rowanjove/Orthos) · Offline config editor
+### [Stratcast-Alpha](https://github.com/rowanjove/Stratcast-Alpha) · CS2 analytics and tournament simulator
 
-<a href="assets/Orthos.png"><img align="right" width="40%" src="assets/Orthos.png" alt="Orthos validating a package.json file in the desktop editor"></a>
+<a href="assets/Stratcast-Alpha.png"><img align="right" width="40%" src="assets/Stratcast-Alpha.png" alt="Stratcast-Alpha CS2 predictive analytics workbench"></a>
 
-A one-line change can be hard to spot after someone reformats an entire JSON file. Orthos compares the underlying keys and values, so you can see which setting changed and what it used to be.
+A local Counter-Strike 2 prediction workbench combining bitemporal point-in-time SQLite storage, a 128-state map veto DP model, Valve Swiss rule simulation and calibrated M0–M12 ensembles.
 
-Open a file or paste a snippet to track down syntax errors, then review the proposed fixes. Parsing and comparison stay on your machine.
+Simulate custom tournaments, optimize Major Pick'Em brackets with branch-and-bound search, and run CPU or CUDA Monte Carlo simulations with reproducible CLI output.
 
-[Download](https://github.com/rowanjove/Orthos/releases/latest) · [English guide](https://github.com/rowanjove/Orthos/blob/HEAD/README.en.md)
-
-<br clear="all">
-
-### [MarkClip](https://github.com/rowanjove/MarkClip) · Web pages to Markdown
-
-<a href="assets/MarkClip.png"><img align="right" width="40%" src="assets/MarkClip.png" alt="MarkClip browser extension with article and selection controls"></a>
-
-Sometimes the useful part of a tutorial is a single code sample and the paragraph above it. Select those lines or clip the whole article, then check the Markdown preview before saving.
-
-MarkClip preserves code blocks, equations and tables. You can bundle the images with the text so the diagrams still make sense when you reopen your notes offline.
-
-[Download](https://github.com/rowanjove/MarkClip/releases/latest) · [English guide](https://github.com/rowanjove/MarkClip/blob/HEAD/README.en.md)
+[Download](https://github.com/rowanjove/Stratcast-Alpha/releases/latest) · [English guide](https://github.com/rowanjove/Stratcast-Alpha/blob/HEAD/README_EN.md)
 
 <br clear="all">
 
@@ -69,16 +69,28 @@ AI agents can draft scenes and flag continuity problems. Pause a run to revise a
 
 <br clear="all">
 
+### [Postcase](https://github.com/rowanjove/Postcase-X) · Saving threads from X
+
+<a href="assets/Postcase-X.png"><img align="right" width="40%" src="assets/Postcase-X.png" alt="Light, dark and floating export panels in Postcase"></a>
+
+Open a thread on X and scroll to load the posts you want to keep. Postcase gathers the author’s posts into one Markdown file, complete with quotes, images and links back to the originals.
+
+Copy the text straight into your notes, or save a ZIP with the images alongside the text. Pairs with [XlikeMind](https://github.com/rowanjove/XlikeMind) when you want to incrementally archive likes and bookmarks.
+
+[Download](https://github.com/rowanjove/Postcase-X/releases/latest) · [English guide](https://github.com/rowanjove/Postcase-X/blob/HEAD/README.en.md) · [Chrome Web Store](https://chromewebstore.google.com/detail/x-markdown-exporter/alicknocngkldhijfocddaepnfpgjlee)
+
+<br clear="all">
+
 ---
 
 <details>
 <summary><b>More projects by subject</b></summary>
 
 **Reading & archiving**<br>
-[Rivu](https://github.com/rowanjove/Rivu) · [WebVault](https://github.com/rowanjove/WebVault) · [Loomark](https://github.com/rowanjove/Loomark) · [Browsory](https://github.com/rowanjove/Browsory) · [XlikeMind](https://github.com/rowanjove/XlikeMind)
+[MarkClip](https://github.com/rowanjove/MarkClip) *(web clipper)* · [Rivu](https://github.com/rowanjove/Rivu) *(RSS reader)* · [WebVault](https://github.com/rowanjove/WebVault) *(WARC replay)* · [Loomark](https://github.com/rowanjove/Loomark) *(research crawler)* · [XlikeMind](https://github.com/rowanjove/XlikeMind) *(X likes & bookmarks library)*
 
 **Desktop utilities**<br>
-[RunTelos](https://github.com/rowanjove/RunTelos) · [StackHome](https://github.com/rowanjove/StackHome) · [TuXuArchive](https://github.com/rowanjove/TuXuArchive) · [OCR AI Translator](https://github.com/rowanjove/OCR-AI-Translator)
+[Orthos](https://github.com/rowanjove/Orthos) · [RunTelos](https://github.com/rowanjove/RunTelos) · [StackHome](https://github.com/rowanjove/StackHome) · [TuXuArchive](https://github.com/rowanjove/TuXuArchive) · [OCR AI Translator](https://github.com/rowanjove/OCR-AI-Translator)
 
 **Networks & file sharing**<br>
 [ProxyDuck](https://github.com/rowanjove/ProxyDuck) · [HomeRadar](https://github.com/rowanjove/HomeRadar) · [Metaxy](https://github.com/rowanjove/Metaxy) · [CF-Nexarch](https://github.com/rowanjove/CF-Nexarch)
@@ -87,10 +99,10 @@ AI agents can draft scenes and flag continuity problems. Pause a run to revise a
 [Rendora](https://github.com/rowanjove/Rendora) · [AgentAtlas](https://github.com/rowanjove/AgentAtlas) · [Personal Site Matrix](https://github.com/rowanjove/Personal-Site-Matrix)
 
 **AI & media**<br>
-[ModelDeck](https://github.com/rowanjove/ModelDeck) · [CueVault](https://github.com/rowanjove/CueVault) · [AI Music Processor](https://github.com/rowanjove/AI-Music-Processor) · [Changkong Daily](https://github.com/rowanjove/changkong-daily-newsroom) · [Douyin Live Helper](https://github.com/rowanjove/Douyin-Live-Helper)
+[CueVault](https://github.com/rowanjove/CueVault) · [AI Music Processor](https://github.com/rowanjove/AI-Music-Processor) · [Changkong Daily](https://github.com/rowanjove/changkong-daily-newsroom) · [Douyin Live Helper](https://github.com/rowanjove/Douyin-Live-Helper)
 
 **Games & simulations**<br>
-[Stratcast-Alpha](https://github.com/rowanjove/Stratcast-Alpha) · [WOL](https://github.com/rowanjove/WOL)
+[WOL](https://github.com/rowanjove/WOL)
 
 **Experiments**<br>
 [Worldara](https://github.com/rowanjove/Worldara) · [Pixkin](https://github.com/rowanjove/Pixkin) · [PanNexus](https://github.com/rowanjove/PanNexus) · [MediaFlow](https://github.com/rowanjove/MediaFlow)
