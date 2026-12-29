@@ -89,6 +89,9 @@ Copy the text straight into your notes, or save a ZIP with the images alongside 
 **Reading & archiving**<br>
 [MarkClip](https://github.com/rowanjove/MarkClip) *(web clipper)* · [Rivu](https://github.com/rowanjove/Rivu) *(RSS reader)* · [WebVault](https://github.com/rowanjove/WebVault) *(WARC replay)* · [Loomark](https://github.com/rowanjove/Loomark) *(research crawler)* · [XlikeMind](https://github.com/rowanjove/XlikeMind) *(X likes & bookmarks library)*
 
+**Market research**<br>
+[Chengxuan](https://github.com/rowanjove/Chengxuan) *(Windows watchlists and end-of-day reviews for Shanghai stocks, ETFs and index funds)*
+
 **Desktop utilities**<br>
 [Orthos](https://github.com/rowanjove/Orthos) · [RunTelos](https://github.com/rowanjove/RunTelos) · [StackHome](https://github.com/rowanjove/StackHome) · [TuXuArchive](https://github.com/rowanjove/TuXuArchive) · [OCR AI Translator](https://github.com/rowanjove/OCR-AI-Translator)
 
